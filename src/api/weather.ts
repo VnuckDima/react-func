@@ -8,7 +8,7 @@ export async function searchCities(query: string): Promise<GeocodingResult[]> {
     format: "json",
   });
 
-  const response = await fetch(`/api/v1/search?${params}`);
+  const response = await fetch(`https://geocoding-api.open-meteo.com/v1/search?${params}`);
   if (!response.ok) {
     throw new Error(`Failed to search cities: ${response.status}`);
   }
@@ -39,7 +39,7 @@ export async function fetchCurrentWeather(
     timezone: "auto",
   });
 
-  const response = await fetch(`/weather/v1/forecast?${params}`);
+  const response = await fetch(`https://api.open-meteo.com/v1/forecast?${params}`);
   if (!response.ok) {
     throw new Error(`Failed to fetch weather: ${response.status}`);
   }
