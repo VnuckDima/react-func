@@ -1,0 +1,13 @@
+[formatter]
+indent_style = "space"
+indent_width = 2
+line_width = 100
+quote_style = "single"
+trailing_commas = "es5"
+semicolons = true
+bracket_spacing = true
+arrow_parentheses = "always"
+end_of_line = "lf"
+
+[formatter.jsx]
+self_closing_tags = true
