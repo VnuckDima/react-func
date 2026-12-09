@@ -1,0 +1,16 @@
+{
+  "$schema": "https://oxc-project.github.io/schemas/oxlintrc.json",
+  "plugins": {
+    "react": true,
+    "typescript": true,
+    "jsx-a11y": true,
+    "unicorn": true
+  },
+  "rules": {
+    "react/react-in-jsx-scope": "off",
+    "react/prop-types": "off",
+    "no-unused-vars": ["error", { "argsIgnorePattern": "^_" }],
+    "@typescript-eslint/no-unused-vars": ["error", { "argsIgnorePattern": "^_" }]
+  },
+  "ignorePatterns": ["node_modules", "dist", "build", "coverage", "*.config.*"]
+}
